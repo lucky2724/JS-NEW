@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Array methods</title>
+</head>
+<body style="background-color: antiquewhite;">
+    <h1 style="background-color: rgb(1, 181, 252); color: white;">Array methods</h1>
+    <h2>Map()</h2>
+    <h2>filter()</h2>
+    <h2>reduce()</h2>
+    <script>
+        const myArray=[1,2,3,4,5];
+        myArray.forEach(iterate)
+
+        function iterate(i,index){
+            console.log(index + " : " + i);
+        }
+
+
+       /* for(let i=0;i<myArray.length;i++){
+            console.log(myArray[i]);
+        }*/
+
+       const array1=[1,2,3,4,5,6];
+       const array2=[];
+
+        array1.forEach(function(item){
+        array2.push(item*15);            //forEach method
+        console.log(array2)
+       })
+       console.log("New array",array2)
+
+
+       const arr11=[1,2,3,4,5];
+       const arr22=arr11.map(item=>item*12);     //map  method
+       console.log(arr22);
+
+
+
+       console.log("Map method=>");
+       const arrayMap=[1,2,3,4,5];
+       const multiple= arrayMap.map(function(item){   //map 
+        return item*10;
+       });
+       console.log(multiple);
+
+
+       console.log("Filter method==>");
+       const filterArray=[1,2,3,4,5,6,7,8,9,10];
+       const odd=filterArray.filter(function(item){  //reduce
+        return item%2!=0;
+       });
+       console.log("odd is",odd);
+
+
+
+       console.log("reduce method==>")
+       const reduceArray=[1,2,3,4,5];
+       let total=0;
+
+       for (let i=0;i<reduceArray.length;i++){
+        total+=reduceArray[i];
+       }
+       console.log(total);
+
+
+       const myArray3=[1,2,3,4,5];
+       const sum=myArray3.reduce(function(sum,i){     //reduce sum
+        return sum+i;
+       },0);
+       console.log(sum);
+
+       const myArray2=[1,2,3,4,5];
+       const factorial=myArray2.reduce(function(fact,i){ // reduce multiple
+        return fact*i;
+       },1);
+       console.log(factorial);
+
+
+
+    </script>
+</body>
+</html>

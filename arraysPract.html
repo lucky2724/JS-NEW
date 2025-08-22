@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>array pract</title>
+</head>
+<body>
+    <h1>Arrays Practice ==></h1>
+    <script> 
+        console.log("fruits using push and pop==>")
+        const fruits=["'apple","banana","Cherry"];
+        fruits.push("mango","kivi")
+        fruits.pop();
+        console.log(fruits);
+
+        const empty=[];
+        empty.push("lucky","surya","raju");
+        empty.pop();
+        empty.pop();
+        console.log(empty);
+
+
+        console.log("shift and unshift");
+
+        const arr=["b","c"];
+        arr.unshift("a","m","n");
+        arr.shift();
+        arr.shift();
+        console.log(arr);
+
+
+        console.log("Splice ==>")
+
+        const del=["a","b","c","d"];
+        del.splice(1,2,"x","y");
+        del.splice(2,2);
+        del.splice(1,0,"splice");
+        console.log(del);
+
+
+        console.log("indexOf and iclude")
+
+        const arr2=[10,20,30,100];
+        console.log(arr2.indexOf(30));
+        console.log(arr2.includes(100));
+         
+        console.log("concatnation using arrays")
+
+        const array1=[1,2];
+        const array2=[3,4];
+        let con=array1.concat(array2);
+        console.log(con);
+
+        const a1=["a"];
+        const a2=["b","c"];
+        const a3=["d"];
+        let merge=a1.concat(a2,a3);
+        console.log(merge);
+
+
+        console.log("Join ")
+
+        const js=["Javascript" ,"is","fun."];
+        let sent=js.join(" ");
+        console.log(sent);
+
+
+        const sample=[5,4,3,2,1];
+        let s=sample.join("-");
+        console.log(s)
+
+        console.log("copying arrayys==>")
+        const copy1=[1,2,3];
+        const copy2=copy1.slice();
+
+        copy2.push(6);
+        console.log(copy2)
+
+        console.log("destructuring arrays:");
+         
+        const array=[10,20,30];
+        const[a,b,c]=array;
+        console.log(a);
+        console.log(b);
+        console.log(c);
+
+
+
+
+
+       
+    </script>
+</body>
+</html>

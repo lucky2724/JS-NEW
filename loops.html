@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loops</title>
+</head>
+<body>
+    <h1>Loops==></h1>
+    <script>
+        let i=1;
+
+       /* while(i<=10){
+            console.log("Even Number:",i);
+            i++;                                 ==>while loop
+        }
+
+
+        for(let i=2;i<=10;i+=2){
+            console.log("even",i);         //==>For loop
+        }
+        
+
+
+        let num=0;
+        while(num<0.5){           //==>while loop w/o terminted
+            num=Math.random();
+            console.log(num);
+        }       */
+
+
+
+       const array1=['lucky',9502876688,'surya',7702441585];
+
+       for(i=0;i<array1.length;i++){          //===>Atrray using loops
+        let name=array1[i];
+        console.log(name);
+       }
+
+
+        const array2=[1,2,4,7,4];
+        let sum=0;
+        for(let i=0;i<array2.length;i++){
+            let num=array2[i];
+            sum+=num;                     //====>SUM of array elements
+        }
+        console.log("Sum of array elements is:",sum);
+
+
+
+        const array4=[1,2,3];
+        const array5=[];
+        for (let i=0;i<array4.length;i++){
+            let num=array4[i];
+ 
+            array5.push(num*2);          //===>ARRAY double
+        }
+        console.log(array5)
+
+
+
+        const array3=[1,2,3];
+        const double=array3.map(item=>item*2);
+        console.log(double);
+
+
+
+        
+
+
+
+
+
+       
+
+    </script>
+    
+</body>
+</html>

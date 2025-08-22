@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Array operations</title>
+</head>
+<body>
+    <h1>Array operations</h1>
+    <script>
+        console.log("Insert and delete and update==>")
+        const arr=[1,2,3];
+        arr.push(10);      //.push add ele in ending
+        arr.unshift(50);  //.unshift add ele in starting
+        arr.splice(1,1);   //.splice dremove using index value
+        arr.pop();    //remove  from end 
+        arr.shift();  //remove from starting element
+
+        arr[1]=50; //update using index
+
+        arr.splice(0,2,99,9990);  //update 2 or more values
+        console.log(arr);
+
+        console.log("include index")
+        const arr1=[1,5,10];
+        console.log(arr1.includes(50));   //check if an elements an exist
+        console.log(arr1.indexOf(5));     //find index position 
+
+        console.log(arr1);
+        console.log("cocatenation==>")
+        const array1=[1,2,3];
+        const array2=[4,5,6];
+        
+        const concatnation=array1.concat(array2);   //concatenate 2 arrays 
+        console.log(concatnation);
+
+        console.log("Join ")
+
+        const arr2=[1,2,3,4];
+        const sum1=arr2.join(" * ");    //join array elements into a string
+        console.log(eval(sum1));   //eval is used to string as js code
+           
+        console.log("copy amd slicing")
+        const arrr1=[1,5,10];
+        const arrr2=arrr1.slice();   //copy arrays slice 
+
+        arrr2.push(6);
+        console.log(arrr1);
+        console.log(arrr2);
+
+        console.log("Destructuring==>")
+
+        const[a,...b]=arr1;
+        
+        console.log(a);
+        console.log(b);
+        //console.log(c);
+
+
+
+        
+    </script>
+    
+</body>
+</html>

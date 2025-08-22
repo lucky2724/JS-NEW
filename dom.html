@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dom</title>
+  </head>
+  <body>
+    <button>Subscribe</button>
+    <button class="js-btn">follow</button>
+    <script>
+     
+        console.log(document.querySelector("button").innerHTML);
+        document.querySelector("button").innerHTML="Subscribed";
+
+       const buttonele= document.querySelector(".js-btn");
+       console.log(buttonele);
+       buttonele.innerHTML="Following";
+
+        
+
+
+
+
+
+    /*
+      const product = {
+        name: "shirt",
+        price: 500,
+        rating: {
+          stars: 4.5,
+        },
+        fun: function add() {
+          console.log("function inside");
+        },
+      };
+
+
+      document.body.innerHTML="hello";
+      document.title="Dom manipulation";
+    */
+
+
+    //console.log(document.title);
+    //console.log(typeof document.body);
+   // document.body.innerHTML="<button>Hello</button>";
+
+
+
+    </script>
+  </body>
+</html>

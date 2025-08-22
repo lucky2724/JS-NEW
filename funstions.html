@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>functions</title>
+</head>
+<body>
+    <script>
+        /*function fun1(){
+            console.log("Hello js");
+            console.log(5+6);
+
+
+        }
+        fun1()
+        fun1()*/
+
+        /*function taxCalculate(cost,tax=0.1){
+             console.log(cost*tax);
+        }
+        taxCalculate(2000,0.2);
+        taxCalculate(1000,0.5);
+        taxCalculate(5000); //default tax=0.1*/
+
+
+        function greet1(){
+            console.log("Hello");
+        }
+        greet1();
+
+
+        function greet(name="Hi there!!"){
+            console.log(name);
+          
+        }
+        greet();
+
+
+
+        function convertTofahrenheit(celsius){
+            return(celsius*9/5)+32;
+        }
+        console.log(convertTofahrenheit(25))
+
+
+        function convertToCelsius(Fahrenheit){
+            return(Fahrenheit-32)*5/9;
+        }
+        console.log(convertToCelsius(86))
+
+
+        function convertTemparature(degrees,unit){
+            if (unit==='C'){
+                return `${(convertTofahrenheit(degrees))}F`;
+
+            }else if(unit==='F'){
+                return `${convertToCelsius(degrees)}C`;
+
+            }else{
+                return 'Invalid';
+            }
+
+        }
+        console.log(convertTemparature(25,'C'));
+        console.log(convertTemparature(86,'F'));
+
+
+        function convertLength(length,from,to){
+            if (from===to) return `${length} ${to}`;
+        
+            if (from==='miles' && to==='km') return `${length *1.6}km`;
+
+            if (from==='km' && to==='miles') return `${length /1.6}miles`;
+
+            return "invalid conversion";
+
+           
+
+        }
+        console.log(convertLength(50,'miles','km'));
+        console.log(convertLength(80,'km','miles'));
+        console.log(convertLength(150,'km','km'));
+
+
+
+
+        const add=(n1,n2)=>console.log(n1+n2);
+        add(5,8);
+
+
+        
+
+
+
+
+
+    </script>
+</body>
+</html>
